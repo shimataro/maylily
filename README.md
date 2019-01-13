@@ -27,7 +27,7 @@ Just import and call `maylily()`!
 ### JavaScript
 
 ```javascript
-var maylily = require("maylily").default;
+var maylily = require("maylily");
 
 function main() {
     // returns a Promise object
