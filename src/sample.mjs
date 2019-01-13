@@ -9,7 +9,7 @@ maylily({
 for(let i = 0; i < 1000; i++)
 {
 	maylily()
-		.then(function(id)
+		.then((id) =>
 		{
 			console.log(id);
 		});

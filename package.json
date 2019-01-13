@@ -31,10 +31,12 @@
   },
   "scripts": {
     "build": "run-p build:*",
-    "build:js": "npm run build-core",
+    "build:cjs": "npm run build-core",
+    "build:esm": "cross-env BABEL_ENV=esm npm run build-core -- --keep-file-extension",
     "build-core": "babel ./src --out-dir ./dist --source-maps",
     "watch": "run-p watch:*",
-    "watch:js": "npm run build-core -- --watch",
+    "watch:cjs": "npm run build-core -- --watch",
+    "watch:esm": "cross-env BABEL_ENV=esm npm run build-core -- --keep-file-extension --watch",
     "verify": "run-p lint",
     "lint": "run-p lint:*",
     "lint:es": "eslint ./src --ext .es",
@@ -54,6 +56,7 @@
   "devDependencies": {
     "babel-core": "7.0.0-bridge.0",
     "babel-eslint": "10.0.1",
+    "cross-env": "5.2.0",
     "eslint": "5.12.0",
     "eslint-plugin-import": "2.14.0",
     "markdownlint-cli": "0.13.0",
