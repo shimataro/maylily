@@ -27,12 +27,12 @@ Just import and call `maylily()`!
 ### JavaScript (require, Promise)
 
 Traditional syntax.
-This will run on most JavaScript engine.
+This code will run on most JavaScript engine.
 
 ```javascript
 var maylily = require("maylily");
 
-function main() {
+(function() {
     // returns a Promise object
     maylily()
         .then(function(id) {
@@ -41,9 +41,7 @@ function main() {
         .catch(function(err) {
             // err is instance of Error
         });
-}
-
-main();
+}();
 ```
 
 ### ECMAScript 7 (require, async/await)
@@ -54,39 +52,33 @@ Async/await syntax is easy to read
 ```javascript
 const maylily = require("maylily");
 
-async function main() {
+(async() => {
     try {
-        // returns a Promise object
         const id = await maylily();
         // do something...
     }
     catch(err) {
         // err is instance of Error
     }
-}
-
-main();
+})();
 ```
 
 ### ES Modules / Babel / TypeScript (import, async/await)
 
 VERY modern syntax!
 
-```typescript
+```javascript
 import maylily from "maylily";
 
-async function main() {
+(async() => {
     try {
-        // returns a Promise object
         const id = await maylily();
         // do something...
     }
     catch(err) {
         // err is instance of Error
     }
-}
-
-main();
+})();
 ```
 
 ## How to customize
@@ -114,7 +106,7 @@ Generated value is stringified multiple precision integer (in specified radix).
 example:
 
 ```javascript
-// holds the change until next change
+// keeps options until next change
 maylily({
     timeBase: Date.parse("2017-01-01T00:00:00Z"),   // if your service starts in 2017, this is enough.
     machineBits: 1                                  // if required number machines are up to 2, this is enough.
