@@ -1,7 +1,7 @@
 /**
  * Type definitions for MayLily
  */
-export = maylily;
+export default maylily;
 
 interface MaylilyOptions {
 	/** radix of generated ID */
