@@ -44,8 +44,8 @@
     "lint:md": "markdownlint . --ignore ./node_modules",
     "lint:yaml": "yamllint .*.yml *.yml --ignore=node_modules/**/*.yml --ignore=node_modules/**/*.yaml",
     "postinstall": "npm run build",
-    "sample:cjs": "node dist/sample.js",
-    "sample:esm": "node --experimental-modules dist/sample.mjs",
+    "example:cjs": "node dist/example.js",
+    "example:esm": "node --experimental-modules dist/example.mjs",
     "check-updates": "ncu"
   },
   "dependencies": {
