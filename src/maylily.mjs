@@ -38,7 +38,7 @@ let sequence = 0;
 
 /**
  * generate unique ID
- * @param {?MaylilyOptions} [options=null] ID options
+ * @param {MaylilyOptions | null} [options = null] ID options
  * @return {Promise<string>} generated ID
  */
 function maylily(options = null)
