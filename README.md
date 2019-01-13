@@ -104,8 +104,6 @@ See [CHANGELOG.md](CHANGELOG.md).
 [link-build-macos]: https://travis-ci.org/shimataro/maylily
 [image-build-linux]: https://img.shields.io/travis/shimataro/maylily/master.svg?label=Linux
 [link-build-linux]: https://travis-ci.org/shimataro/maylily
-[image-code-coverage]: https://img.shields.io/codecov/c/github/shimataro/maylily/master.svg
-[link-code-coverage]: https://codecov.io/gh/shimataro/maylily
 [image-release]: https://img.shields.io/github/release/shimataro/maylily.svg
 [link-release]: https://github.com/shimataro/maylily/releases
 [image-engine]: https://img.shields.io/node/v/adjuster.svg
