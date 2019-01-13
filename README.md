@@ -7,7 +7,7 @@
 [![Node.js version][image-engine]][link-engine]
 [![License][image-license]][link-license]
 
-[![NPM](https://nodei.co/npm/maylily.svg?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/maylily/)
+[![NPM][image-npm]][link-npm]
 
 distributable, serverless, and customizable unique ID generator based on [Snowflake](https://github.com/twitter/snowflake/tree/snowflake-2010/)
 
@@ -137,3 +137,5 @@ See [CHANGELOG.md](CHANGELOG.md).
 [link-engine]: https://nodejs.org/
 [image-license]: https://img.shields.io/github/license/shimataro/maylily.svg
 [link-license]: ./LICENSE
+[image-npm]: https://nodei.co/npm/maylily.svg?downloads=true&downloadRank=true&stars=true
+[link-npm]: https://nodei.co/npm/maylily/
