@@ -11,6 +11,15 @@
 
 distributable, serverless, and customizable unique ID generator based on [Snowflake](https://github.com/twitter/snowflake/tree/snowflake-2010/)
 
+## Features
+
+* distributable / scalable
+* no external servers required
+* customizable
+* supports 2-36 radix
+* supports multiple precision integer
+* supports CommonJS, ES Modules, TypeScript
+
 ## How to install
 
 Install by `npm`.
