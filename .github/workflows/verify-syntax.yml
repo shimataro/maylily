@@ -38,7 +38,7 @@ jobs:
     - name: Confirm Node.js version
       run: node -v
     - name: Check syntax
-      run: node ./dist/index.js
+      run: node ./dist/maylily.js
   syntax-mjs:
     name: Check ES Modules
     runs-on: ${{ matrix.platform }}
@@ -77,7 +77,7 @@ jobs:
     - name: Confirm Node.js version
       run: node -v
     - name: Check .mjs syntax
-      run: node --experimental-modules ./dist/index.mjs
+      run: node --experimental-modules ./dist/maylily.mjs
   syntax-mjs-windows:
     name: Check ES Modules on ${{ matrix.platform }} / Node.js v${{ matrix.nodejs }}
     runs-on: ${{ matrix.platform }}
@@ -110,7 +110,7 @@ jobs:
     - name: Confirm Node.js version
       run: node -v
     - name: Check .mjs syntax
-      run: node --experimental-modules ./dist/index.mjs
+      run: node --experimental-modules ./dist/maylily.mjs
   syntax-mjs-new:
     name: Check new ES Modules
     runs-on: ${{ matrix.platform }}
@@ -139,4 +139,4 @@ jobs:
     - name: Install dependencies (only production)
       run: npm ci --only=production
     - name: Check .mjs syntax
-      run: node --experimental-modules --es-module-specifier-resolution=node ./dist/index.mjs
+      run: node --experimental-modules --es-module-specifier-resolution=node ./dist/maylily.mjs
