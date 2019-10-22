@@ -5,6 +5,7 @@
 
 BASE_BRANCH="develop"
 
+PRODUCT_NAME="MayLily"
 PACKAGE_NAME="maylily"
 URL_PRODUCT="https://github.com/shimataro/${PACKAGE_NAME}"
 URL_REPOSITORY="${URL_PRODUCT}.git"
@@ -164,7 +165,7 @@ Remaining processes are...
 	${URL_RELEASE}
 	Tag version: ${COLOR_INPUT}${TAG}${COLOR_RESET}
 	Target: ${COLOR_INPUT}${TARGET_BRANCH}${COLOR_RESET}
-	Release title: ${COLOR_INPUT}${PACKAGE_NAME} ${VERSION} released${COLOR_RESET}
+	Release title: ${COLOR_INPUT}${PRODUCT_NAME} ${VERSION} released${COLOR_RESET}
 	Description this release: (copy and paste CHANGELOG.md)
 6. Post processing
 	${COLOR_COMMAND}git checkout ${BASE_BRANCH}${COLOR_RESET}
