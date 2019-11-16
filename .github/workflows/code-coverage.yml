@@ -5,7 +5,7 @@ name: Code Coverage
 jobs:
   code-coverage:
     name: Report Code Coverage
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       matrix:
         os:
